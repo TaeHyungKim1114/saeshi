@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SaeShi | 다회용기 주간 리포트",
+  title: "세계와시민 GCP 프로젝트 | 다회용기 주간 리포트",
   description:
     "다회용기 사용 횟수를 입력하면 최근 7일 데이터를 바탕으로 그래프와 주간 리포트를 만들어주는 웹앱",
 };

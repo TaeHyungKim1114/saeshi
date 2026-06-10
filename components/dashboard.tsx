@@ -66,8 +66,8 @@ export function Dashboard() {
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
         <header className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
-              SaeShi
+            <p className="text-sm font-semibold tracking-wide text-emerald-700">
+              세계와시민 GCP 프로젝트
             </p>
             <h1 className="mt-2 text-3xl font-semibold text-slate-900 sm:text-4xl">
               다회용기 주간 리포트
